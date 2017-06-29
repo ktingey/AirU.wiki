@@ -1,3 +1,3 @@
 ## Getting Started
 
-* [Installation]
+* [Installation] {https://github.com/ktingey/AirU/wiki/Installation}
