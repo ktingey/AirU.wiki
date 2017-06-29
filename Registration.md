@@ -8,11 +8,13 @@ Registering your AirU board will allow you to receive critical updates on softwa
 * http://10.0.0.1 if you have a XFINITY router
 2. You are prompted to enter a username and password.  Enter the following default credentials:
 **Note*:* username and password are both case sensitive
-*Username: **admin**
-*Password: **password**
+* Username: **admin**
+* Password: **password**
 
-* If you don't know your username and password, the default is often  **admin** and **password** respectively.
-* The username and password are case-sensitive
+![](https://github.com/ktingey/AirU/blob/master/images/router-login.png)
+
+**Note:** If the default login credentials do not work, you might have changed the admin password. If you cannot remember your new password, you can request your device to be registered by an admin.  Contact the AirU dev team for more information.
+
 * If you need additional assistance with router login, see
   * [How do I login to my NETGEAR home router?](http://kb.netgear.com/app/answers/detail/a_id/980)
   * [How do I login to my XFINITY home router?](https://www.xfinity.com/support/internet/securing-wireless-gateway-network/)
