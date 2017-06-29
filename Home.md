@@ -1,4 +1,4 @@
-![](https://github.com/ktingey/AirU/blob/master/images/airu-logo.png)
+<center>![](https://github.com/ktingey/AirU/blob/master/images/airu-logo.png)</center>
 
 ## Welcome to the AirU wiki!
 
