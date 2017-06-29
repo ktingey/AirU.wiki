@@ -1,20 +1,24 @@
-Physical Installation
-
+**Physical Installation**  
 The AirU station is versatile and can be mounted on many surfaces.  Here you will find mounting and installation instructions.
 
-Housing Assembly
+**Housing Assembly**  
 Align the tick marks on the back of the assembly with those on the lid.  Twist the lid to lock it to the back of the assembly.
-Device Mounting
+
+**Device Mounting**  
+
 Option 1: Strings
 *  Attach a string or a hook (or similar) to the eyelet supplied on the assembly
+
 Option 2: Screws
 *  Insert two mounted screws into the screw slots located on the back of the assembly.
-*  Print a copy of the PDF template and use it to align the screws in a secure wall.
+*  Print a copy of the PDF template (attached) and use it to align the screws in a secure wall.
+
 Option 3: Nails
 *  Open the assembly.
 *  Remove the circuit board.
 *  Nail the back of the assembly securely into a wall.
 *  Reassemble the device on the wall.
+
 Option 4: Zip Ties
 *  Insert two zip ties through the zip tie squares located on the back of the assembly.
 *  Wrap zip ties around a pole and tighten.
