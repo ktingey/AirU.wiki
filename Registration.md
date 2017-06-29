@@ -18,3 +18,7 @@ Registering your AirU board will allow you to receive critical updates on softwa
 * If you need additional assistance with router login, see
   * [How do I login to my NETGEAR home router?](http://kb.netgear.com/app/answers/detail/a_id/980)
   * [How do I login to my XFINITY home router?](https://www.xfinity.com/support/internet/securing-wireless-gateway-network/)
+
+3. Once the BASIC Home screen displays, select **Attached Devices**
+
+The Wireless Devices section lists devices that are connected to your home's wireless network.  The AirU
