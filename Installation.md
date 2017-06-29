@@ -11,7 +11,7 @@ Option 1: Strings
 
 Option 2: Screws
 *  Insert two mounted screws into the screw slots located on the back of the assembly.
-*  Print a copy of the PDF template (attached) and use it to align the screws in a secure wall.
+*  [Print a copy of the PDF template](https://github.com/ktingey/AirU/blob/master/images/Base_v2.1.PDF) and use it to align the screws in a secure wall.
 
 Option 3: Nails
 *  Open the assembly.
@@ -22,4 +22,3 @@ Option 3: Nails
 Option 4: Zip Ties
 *  Insert two zip ties through the zip tie squares located on the back of the assembly.
 *  Wrap zip ties around a pole and tighten.
-
