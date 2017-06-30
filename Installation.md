@@ -1,26 +1,28 @@
-**Physical Installation**  
 The AirU station is versatile and can be mounted on many surfaces.  Here you will find mounting and installation instructions.
 
-**Housing Assembly**  
-Align the tick marks on the back of the assembly with those on the lid.  Twist the lid to lock it to the back of the assembly.
-
-**Device Mounting**  
+**Mount AirU Housing**
+See image below for each mounting option.
 
 Option 1: Strings
 *  Attach a string or a hook (or similar) to the eyelet supplied on the assembly
 
-Option 2: Screws
-*  Insert two mounted screws into the screw slots located on the back of the assembly.
-*  [Print a copy of the PDF template](https://github.com/ktingey/AirU/blob/master/images/Base_v2.1.PDF) and use it to align the screws in a secure wall.
+Option 2: Screws or Nails
+* Screws
+  *  Insert two mounted screws into the screw slots located on the back of the assembly.
+  *  [Print a copy of the PDF template](https://github.com/ktingey/AirU/blob/master/images/Base_v2.1.PDF) and use it to align the screws in a secure wall.
 
-Option 3: Nails
-*  Open the assembly.
-*  Remove the circuit board.
-*  Nail the back of the assembly securely into a wall.
-*  Reassemble the device on the wall.
+* Nails
+  *  Open the assembly.
+  *  Remove the circuit board.
+  *  Nail the back of the assembly securely into a wall.
+  *  Reassemble the device on the wall.
 
-Option 4: Zip Ties
+Option 3: Zip Ties
 *  Insert two zip ties through the zip tie squares located on the back of the assembly.
 *  Wrap zip ties around a pole and tighten.
 
+**Apply Power**
+
 ![](https://github.com/ktingey/AirU/blob/master/images/mount-guide.png)
+
+**Note:**  If you removed the housing cover and need to reassemble, simply align the tick marks on the back of the assembly with those on the lid.  Twist the lid to lock it to the back of the assembly.
