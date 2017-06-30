@@ -22,3 +22,5 @@ Option 3: Nails
 Option 4: Zip Ties
 *  Insert two zip ties through the zip tie squares located on the back of the assembly.
 *  Wrap zip ties around a pole and tighten.
+
+![](https://github.com/ktingey/AirU/blob/master/images/mount-guide.png)
