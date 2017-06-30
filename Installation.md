@@ -4,7 +4,7 @@ The AirU station is versatile and can be mounted on many surfaces.  At the momen
 ## How to put together an AirU air quality sensor
 
 1. Make sure all parts are present
-![](https://github.com/ktingey/AirU/blob/master/images/step1.png =250x250)
+![](https://github.com/ktingey/AirU/blob/master/images/step1.png | width=100)
 2. Insert circuit board into back
 ![](https://github.com/ktingey/AirU/blob/master/images/step2.png =250x250)
 3. Slide all the way in
