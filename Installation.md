@@ -1,4 +1,5 @@
-**The AirU station is versatile and can be mounted on many surfaces.**
+The AirU station is versatile and can be mounted on many surfaces.  At the moment it is **not** waterproof and requires installation under a overhang.
+***
 
 ## Mount AirU Housing
 
@@ -27,4 +28,6 @@ Option 3: Zip Ties
 **Note:**  If you removed the housing cover and need to reassemble, simply align the tick marks on the back of the assembly with those on the lid.  Twist the lid to lock it to the back of the assembly.
 
 ## Apply Power
+
+Plug in 5v micro USB adapter. See number 4 in the picture above.
 
