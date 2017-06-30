@@ -29,9 +29,11 @@ The Wireless Devices section lists devices that are connected to your home's wir
 
 ![](https://github.com/ktingey/AirU/blob/master/images/attached-devices.png)
 
-4. Locate the IP address of the AirU board and Register
+4. Locate the IP address of the AirU board and register.
 * search for an unknown Device Name or by matching the MAC address with the same MAC address shown on the product label.
 * Open a web browser and type the AirU's IP address
 * Enter in your email address and click 'Register'
 
 ![](https://github.com/ktingey/AirU/blob/master/images/registration.png)
+
+**Note:** We realize this process is not very user friendly.  We are working on another solution, but it isn't as simple as you might think. See the Issues page for more details as to why.
