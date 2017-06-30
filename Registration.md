@@ -28,3 +28,5 @@ The Wireless Devices section lists devices that are connected to your home's wir
 * **MAC address.** The unique MAC address for each device does not change.  The MAC address is shown on the AirU board.
 
 4. Locate the IP address of the AirU board by  
+
+![](https://github.com/ktingey/AirU/blob/master/images/registration.png)
