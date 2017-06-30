@@ -1,6 +1,6 @@
-The AirU station is versatile and can be mounted on many surfaces.  Here you will find mounting and installation instructions.
+**The AirU station is versatile and can be mounted on many surfaces.**
 
-**Mount AirU Housing**
+## Mount AirU Housing
 
 See image below for each mounting option.
 
@@ -22,8 +22,9 @@ Option 3: Zip Ties
 *  Insert two zip ties through the zip tie squares located on the back of the assembly.
 *  Wrap zip ties around a pole and tighten.
 
-**Apply Power**
-
 ![](https://github.com/ktingey/AirU/blob/master/images/mount-guide.png)
 
 **Note:**  If you removed the housing cover and need to reassemble, simply align the tick marks on the back of the assembly with those on the lid.  Twist the lid to lock it to the back of the assembly.
+
+## Apply Power
+
