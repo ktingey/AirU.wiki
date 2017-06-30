@@ -21,4 +21,10 @@ Registering your AirU board will allow you to receive critical updates on softwa
 
 3. Once the BASIC Home screen displays, select **Attached Devices**
 
-The Wireless Devices section lists devices that are connected to your home's wireless network.  The AirU
+The Wireless Devices section lists devices that are connected to your home's wireless network.  The following information is displayed:
+* **Status.** The status of the device, Allowed or Blocked.
+* **Device Name.** If the device name is known, it is shown here.
+* **IP Address.** The IP address that the router assigned to this device when it joined the network. This number can change if a device is disconnected and rejoins the network.
+* **MAC address.** The unique MAC address for each device does not change.  The MAC address is shown on the AirU board.
+
+4. Locate the IP address of the AirU board by  
