@@ -2,16 +2,17 @@ The AirU station is versatile and can be mounted on many surfaces.  At the momen
 ***
 
 ## Mount AirU Housing
+You have four options for mounting the sensor. You may think of others, but these are our suggestions:
 
-See image below for each mounting option.
+**Note:** _It is critical that the power cord and the sensor opening face down when operating the sensor outdoors, otherwise the sensor may gather water._
 
-Option 1: Strings
+Option 1: Hang your AirU with the accompanying string (like a plant).
 *  Attach a string or a hook (or similar) to the eyelet supplied on the assembly
 
-Option 2: Screws or Nails
+Option 2:  Wall mounting with screws (like a smoke detector)
 * Screws
-  *  Insert two mounted screws into the screw slots located on the back of the assembly.
-  *  [Print a copy of the PDF template](https://github.com/ktingey/AirU/blob/master/images/Screw%20Template%20for%20AirU%20Base.PDF) and use it to align the screws in a secure wall.
+  * [Use the PDF template](https://github.com/ktingey/AirU/blob/master/images/Screw%20Template%20for%20AirU%20Base.PDF) to align and drill the 2 accompanying screws into a secure wall.
+  *  Insert the back of the assembly onto the screws using the screw slots.
 
 * Nails
   *  Open the assembly.
@@ -30,4 +31,3 @@ Option 3: Zip Ties
 ## Apply Power
 
 Plug in 5v micro USB adapter. See number 4 in the picture above.
-
