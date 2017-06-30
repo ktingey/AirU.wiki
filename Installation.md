@@ -1,5 +1,26 @@
-The AirU station is versatile and can be mounted on many surfaces.  At the moment it is **not** waterproof and requires installation under a overhang.
+The AirU station is versatile and can be mounted on many surfaces.  At the moment it is **not** waterproof and requires installation under a overhang.  The AirU must be mounted with the cord facing downward as to not collect water.
 ***
+
+## How to put together an AirU air quality sensor
+
+1. Make sure all parts are present
+![]()
+2. Insert circuit board into back
+![]()
+3. Slide all the way in
+![]()
+4. Insert wires from the sensor into the side of the circuit board
+![]()
+5. Put sensor into cover
+![]()
+6. Fold wire around the side of the sensor inside of the cover
+![]()
+7. Attach the two parts of the case together
+![]()
+8. Rotate until the back is firmly secured onto the cover
+![]()
+9. Attach power cable into the board through the hole on the bottom of the sensor case
+![]()
 
 ## Mount AirU Housing
 You have four options for mounting the sensor. You may think of others, but these are our suggestions:
@@ -9,18 +30,18 @@ You have four options for mounting the sensor. You may think of others, but thes
 Option 1: Hang your AirU with the accompanying string (like a plant).
 *  Attach a string or a hook (or similar) to the eyelet supplied on the assembly
 
-Option 2:  Wall mounting with screws (like a smoke detector)
-* Screws
+Option 2:  Wall mounting with...
+* Screws (like a smoke detector)
   * [Use the PDF template](https://github.com/ktingey/AirU/blob/master/images/Screw%20Template%20for%20AirU%20Base.PDF) to align and drill the 2 accompanying screws into a secure wall.
   *  Insert the back of the assembly onto the screws using the screw slots.
 
 * Nails
   *  Open the assembly.
   *  Remove the circuit board.
-  *  Nail the back of the assembly securely into a wall.
+  *  Gently nail the back of the assembly securely into a wall.
   *  Reassemble the device on the wall.
 
-Option 3: Zip Ties
+Option 3: Mount the sensor with zip ties around a pole
 *  Insert two zip ties through the zip tie squares located on the back of the assembly.
 *  Wrap zip ties around a pole and tighten.
 
