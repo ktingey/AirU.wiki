@@ -36,4 +36,4 @@ The Wireless Devices section lists devices that are connected to your home's wir
 
 ![](https://github.com/ktingey/AirU/blob/master/images/registration.png)
 
-**Note:** We realize this process is not very user friendly.  We are working on another solution, but it isn't as simple as you might think. See the Issues page for more details as to why.
+**Note:** We realize this process is not very user friendly.  We are working on another solution.
