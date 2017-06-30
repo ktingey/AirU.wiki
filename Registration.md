@@ -27,6 +27,8 @@ The Wireless Devices section lists devices that are connected to your home's wir
 * **IP Address.** The IP address that the router assigned to this device when it joined the network. This number can change if a device is disconnected and rejoins the network.
 * **MAC address.** The unique MAC address for each device does not change.  The MAC address is shown on the AirU board.
 
-4. Locate the IP address of the AirU board by  
+![](https://github.com/ktingey/AirU/blob/master/images/attached-devices.png)
+
+4. Locate the IP address of the AirU board by searching for an unknown Device Name or by matching the MAC address with the same MAC address shown on the product label.  
 
 ![](https://github.com/ktingey/AirU/blob/master/images/registration.png)
