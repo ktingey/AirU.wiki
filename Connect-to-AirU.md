@@ -6,7 +6,7 @@ Adding your AirU to your WiFi can be a quick and easy process.  Here are a few s
 
 ![](https://github.com/ktingey/AirU/blob/master/images/AP.png)
 
-2. Visit 'www.myairu.local' or 'http://192.168.1.1'
+2. Open a web browser and visit 'www.myairu.local' or '192.168.1.1'
 
 3. Enter your WiFi connectivity settings
 
@@ -19,6 +19,6 @@ Adding your AirU to your WiFi can be a quick and easy process.  Here are a few s
 or
 * unplugging the AirU and plugging it back in
 
-![]()
+![](https://github.com/ktingey/AirU/blob/master/images/reset.JPG)
 
  
