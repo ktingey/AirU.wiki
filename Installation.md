@@ -1,6 +1,7 @@
 The AirU station is versatile and can be mounted on many surfaces.  Here you will find mounting and installation instructions.
 
 **Mount AirU Housing**
+
 See image below for each mounting option.
 
 Option 1: Strings
@@ -9,7 +10,7 @@ Option 1: Strings
 Option 2: Screws or Nails
 * Screws
   *  Insert two mounted screws into the screw slots located on the back of the assembly.
-  *  [Print a copy of the PDF template](https://github.com/ktingey/AirU/blob/master/images/Base_v2.1.PDF) and use it to align the screws in a secure wall.
+  *  [Print a copy of the PDF template](https://github.com/ktingey/AirU/blob/master/images/Screw%20Template%20for%20AirU%20Base.PDF) and use it to align the screws in a secure wall.
 
 * Nails
   *  Open the assembly.
